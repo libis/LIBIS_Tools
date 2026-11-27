@@ -1,5 +1,5 @@
 module Libis
   module Tools
-    VERSION = '1.1.4'
+    VERSION = '1.1.4'.freeze
   end
 end

@@ -1,6 +1,6 @@
-# coding: utf-8
+# frozen_string_literal: true
 
-lib = File.expand_path('../lib', __FILE__)
+lib = File.expand_path('lib', __dir__)
 $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 
 require 'libis/tools/version'
@@ -11,13 +11,14 @@ Gem::Specification.new do |spec|
   spec.version       = ::Libis::Tools::VERSION
   spec.date          = Date.today.to_s
 
-  spec.summary       = %q{LIBIS toolbox.}
-  spec.description   = %q{Some tool classes for other LIBIS gems.}
+  spec.summary       = 'LIBIS toolbox.'
+  spec.description   = 'Some tool classes for other LIBIS gems.'
 
   spec.authors       = ['Kris Dekeyser']
   spec.email         = ['kris.dekeyser@libis.be']
   spec.homepage      = 'https://github.com/libis/LIBIS_Tools'
   spec.license       = 'MIT'
+  spec.required_ruby_version = '>= 3.4'
 
   spec.platform      = Gem::Platform::JAVA if defined?(RUBY_ENGINE) && RUBY_ENGINE == 'jruby'
 
@@ -38,7 +39,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'term-ansicolor', '~> 1.12'
 
   spec.add_runtime_dependency 'concurrent-ruby', '~> 1.3'
-  spec.add_runtime_dependency 'gyoku',  '~> 1.4'
+  spec.add_runtime_dependency 'gyoku', '~> 1.4'
   spec.add_runtime_dependency 'logging', '~> 2.4'
   spec.add_runtime_dependency 'nokogiri', '~> 1.19'
   spec.add_runtime_dependency 'nori', '~> 2.9'

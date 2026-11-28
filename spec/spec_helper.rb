@@ -1,9 +1,11 @@
+# frozen_string_literal: true
+
 # require 'codeclimate-test-reporter'
 # ::CodeClimate::TestReporter.start
 
 # if !defined?(RUBY_ENGINE) || RUBY_ENGINE != 'jruby'
-  require 'coveralls'
-  Coveralls.wear!
+require 'coveralls'
+Coveralls.wear!
 # end
 
 # noinspection RubyResolve

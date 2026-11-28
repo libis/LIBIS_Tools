@@ -39,6 +39,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'term-ansicolor', '~> 1.12'
 
   spec.add_runtime_dependency 'concurrent-ruby', '~> 1.3'
+  spec.add_runtime_dependency 'csv', '~> 3.3.7'
   spec.add_runtime_dependency 'gyoku', '~> 1.4'
   spec.add_runtime_dependency 'logging', '~> 2.4'
   spec.add_runtime_dependency 'nokogiri', '~> 1.19'
@@ -47,6 +48,7 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency 'roo', '~> 2.10'
   spec.add_runtime_dependency 'roo-xls', '~> 1.2'
   spec.add_runtime_dependency 'simple_xlsx_reader', '~> 1.0'
+  spec.add_runtime_dependency 'syslog', '~> 0.4'
   spec.add_runtime_dependency 'thor', '~> 1.5'
   spec.add_runtime_dependency 'tty-config', '~> 0.6'
   spec.add_runtime_dependency 'tty-prompt', '~> 0.23'
